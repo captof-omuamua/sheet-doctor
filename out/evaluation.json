@@ -1,0 +1,197 @@
+{
+ "per_type": {
+  "whitespace": {
+   "planted": 689,
+   "flagged_or_fixed": 689,
+   "tp": 689,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "number_as_text": {
+   "planted": 601,
+   "flagged_or_fixed": 601,
+   "tp": 601,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "currency_symbol": {
+   "planted": 265,
+   "flagged_or_fixed": 265,
+   "tp": 265,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "thousands_format": {
+   "planted": 818,
+   "flagged_or_fixed": 818,
+   "tp": 818,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "european_number": {
+   "planted": 77,
+   "flagged_or_fixed": 77,
+   "tp": 77,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "date_format": {
+   "planted": 1329,
+   "flagged_or_fixed": 1329,
+   "tp": 1329,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "invalid_date": {
+   "planted": 20,
+   "flagged_or_fixed": 20,
+   "tp": 20,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "category_variant": {
+   "planted": 786,
+   "flagged_or_fixed": 786,
+   "tp": 786,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "missing_value": {
+   "planted": 348,
+   "flagged_or_fixed": 348,
+   "tp": 348,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "negative_qty": {
+   "planted": 48,
+   "flagged_or_fixed": 48,
+   "tp": 48,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "total_mismatch": {
+   "planted": 73,
+   "flagged_or_fixed": 73,
+   "tp": 73,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "outlier": {
+   "planted": 38,
+   "flagged_or_fixed": 36,
+   "tp": 36,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.9473684210526315
+  },
+  "duplicate_exact": {
+   "planted": 90,
+   "flagged_or_fixed": 90,
+   "tp": 90,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "duplicate_near": {
+   "planted": 60,
+   "flagged_or_fixed": 60,
+   "tp": 60,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "duplicate_conflict": {
+   "planted": 40,
+   "flagged_or_fixed": 40,
+   "tp": 40,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "junk_row": {
+   "planted": 1,
+   "flagged_or_fixed": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  }
+ },
+ "autofix": {
+  "applied": 4558,
+  "correct": 4558,
+  "accuracy": 1.0,
+  "by_type": {
+   "date_format": {
+    "applied": 1329,
+    "correct": 1329
+   },
+   "thousands_format": {
+    "applied": 818,
+    "correct": 818
+   },
+   "whitespace": {
+    "applied": 689,
+    "correct": 689
+   },
+   "category_variant": {
+    "applied": 783,
+    "correct": 783
+   },
+   "currency_symbol": {
+    "applied": 265,
+    "correct": 265
+   },
+   "number_as_text": {
+    "applied": 601,
+    "correct": 601
+   },
+   "missing_value": {
+    "applied": 73,
+    "correct": 73
+   }
+  }
+ },
+ "row_removals": {
+  "applied": 151,
+  "correct": 151,
+  "accuracy": 1.0
+ },
+ "overall": {
+  "planted": 5283,
+  "detected": 5281,
+  "recall": 0.999621427219383
+ },
+ "rows": {
+  "input_data_rows": 5000,
+  "planted_issues": 5283
+ }
+}
